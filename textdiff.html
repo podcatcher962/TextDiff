@@ -42,6 +42,7 @@ footer{flex-shrink:0;text-align:center;color:var(--fg2);font-size:10px;padding:1
 footer a{color:var(--accent);text-decoration:none}
 @media(max-width:700px){.side{flex-direction:column}}
 </style>
+  <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 </head>
 <body>
 <div class="title-bar">
@@ -212,5 +213,6 @@ function showModal(k){
 buildUI();
 document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.ctrlKey){e.preventDefault();compare()}});
 </script>
+<div id="busuanzi_container_page_pv" style="text-align:center;font-size:12px;color:#888;margin:18px 0 10px;display:none">👁 本页访问 <span id="busuanzi_value_page_pv"></span> 次<span id="busuanzi_container_site_uv"> · 访客 <span id="busuanzi_value_site_uv"></span> 人</span></div>
 </body>
 </html>
